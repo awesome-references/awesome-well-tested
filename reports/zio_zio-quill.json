@@ -1,21 +1,22 @@
 {
   "repository": "zio/zio-quill",
-  "verified_at": "2026-10-12T12:06:33.894080+00:00",
+  "verified_at": "2026-11-30T15:30:21.270509+00:00",
   "tier": "bronze",
-  "tier_reason": "Coverage 82.45% with CI reporting, no mutation testing configured",
+  "tier_reason": "Coverage 82.77% with CI reporting, no mutation testing configured",
   "coverage": {
     "service": "Codecov",
-    "coverage": 82.45,
+    "coverage": 82.77,
     "branch": "master",
     "is_default_branch": true,
-    "measured_at": "2026-10-06T11:21:30.400748Z",
-    "age_days": 6,
+    "measured_at": "2026-11-27T14:12:08.573983Z",
+    "age_days": 3,
     "source": "https://codecov.io/gh/zio/zio-quill"
   },
   "mutation_score": null,
   "mutation_score_source": null,
   "mutation_dashboard": null,
   "mutation_ci_enforced": null,
+  "mutation_context": null,
   "parameterized_tests": {
     "frameworks": [],
     "detected": false,
@@ -31,11 +32,11 @@
     "language": "Scala",
     "license": "Apache-2.0",
     "stars": 2166,
-    "forks": 352,
+    "forks": 354,
     "archived": false,
     "fork": false,
-    "last_push": "2026-10-12T06:11:36Z",
-    "days_since_push": 0,
+    "last_push": "2026-11-28T05:58:33Z",
+    "days_since_push": 2,
     "default_branch": "master"
   },
   "ci": {
