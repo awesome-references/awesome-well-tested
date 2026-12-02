@@ -1,6 +1,6 @@
 {
   "repository": "dkubb/memoizable",
-  "verified_at": "2026-11-23T14:41:21.446488+00:00",
+  "verified_at": "2026-11-30T15:28:17.879358+00:00",
   "tier": "silver",
   "tier_reason": "Mutation testing is configured but no mutation score could be established",
   "coverage": {
@@ -9,7 +9,7 @@
     "branch": "upgrade/dependencies",
     "is_default_branch": false,
     "measured_at": "2020-10-16T13:17:16Z",
-    "age_days": 2229,
+    "age_days": 2236,
     "source": "https://coveralls.io/github/dkubb/memoizable"
   },
   "mutation_score": null,
@@ -36,7 +36,7 @@
     "archived": false,
     "fork": false,
     "last_push": "2026-11-20T16:50:49Z",
-    "days_since_push": 2,
+    "days_since_push": 9,
     "default_branch": "main"
   },
   "ci": {

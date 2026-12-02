@@ -1,15 +1,15 @@
 {
   "repository": "elixir-mint/mint",
-  "verified_at": "2026-11-23T14:42:57.550307+00:00",
+  "verified_at": "2026-11-30T15:29:45.145788+00:00",
   "tier": "bronze",
-  "tier_reason": "Coverage 90.41% with CI reporting, no mutation testing configured",
+  "tier_reason": "Coverage 90.68% with CI reporting, no mutation testing configured",
   "coverage": {
     "service": "Coveralls",
-    "coverage": 90.41,
-    "branch": "http2-manual-stream-window",
-    "is_default_branch": false,
-    "measured_at": "2026-11-17T16:22:42Z",
-    "age_days": 5,
+    "coverage": 90.68,
+    "branch": "main",
+    "is_default_branch": true,
+    "measured_at": "2026-11-30T14:27:33Z",
+    "age_days": 0,
     "source": "https://coveralls.io/github/elixir-mint/mint"
   },
   "mutation_score": null,
@@ -40,8 +40,8 @@
     "forks": 133,
     "archived": false,
     "fork": false,
-    "last_push": "2026-11-17T16:20:58Z",
-    "days_since_push": 5,
+    "last_push": "2026-11-30T14:25:45Z",
+    "days_since_push": 0,
     "default_branch": "main"
   },
   "ci": {

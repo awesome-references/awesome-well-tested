@@ -1,6 +1,6 @@
 {
   "repository": "auth0/Auth0.swift",
-  "verified_at": "2026-11-23T14:42:45.962649+00:00",
+  "verified_at": "2026-11-30T15:29:34.872591+00:00",
   "tier": "bronze",
   "tier_reason": "Coverage 91.26% with CI reporting, no mutation testing configured",
   "coverage": {
@@ -8,8 +8,8 @@
     "coverage": 91.26,
     "branch": "master",
     "is_default_branch": true,
-    "measured_at": "2026-11-23T12:04:18.599737Z",
-    "age_days": 0,
+    "measured_at": "2026-11-27T10:52:44.315749Z",
+    "age_days": 3,
     "source": "https://codecov.io/gh/auth0/Auth0.swift"
   },
   "mutation_score": null,
@@ -31,11 +31,11 @@
     "description": "Auth0 SDK for Apple platforms",
     "language": "Swift",
     "license": "MIT",
-    "stars": 467,
-    "forks": 270,
+    "stars": 468,
+    "forks": 269,
     "archived": false,
     "fork": false,
-    "last_push": "2026-11-23T12:13:26Z",
+    "last_push": "2026-11-30T02:06:16Z",
     "days_since_push": 0,
     "default_branch": "master"
   },

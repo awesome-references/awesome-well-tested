@@ -1,14 +1,14 @@
 {
   "repository": "aallan/vera",
-  "verified_at": "2026-11-23T14:40:25.900940+00:00",
+  "verified_at": "2026-11-30T15:27:26.479347+00:00",
   "tier": "silver",
   "tier_reason": "Mutation testing is configured but no mutation score could be established",
   "coverage": {
     "service": "Codecov",
-    "coverage": 95.73,
+    "coverage": 95.84,
     "branch": "main",
     "is_default_branch": true,
-    "measured_at": "2026-11-23T14:31:55.669722Z",
+    "measured_at": "2026-11-30T12:47:46.630390Z",
     "age_days": 0,
     "source": "https://codecov.io/gh/aallan/vera"
   },
@@ -40,11 +40,11 @@
     "description": "Vera: a programming language designed for LLMs to write",
     "language": "Python",
     "license": "MIT",
-    "stars": 424,
+    "stars": 426,
     "forks": 29,
     "archived": false,
     "fork": false,
-    "last_push": "2026-11-23T14:36:37Z",
+    "last_push": "2026-11-30T04:11:42Z",
     "days_since_push": 0,
     "default_branch": "main"
   },

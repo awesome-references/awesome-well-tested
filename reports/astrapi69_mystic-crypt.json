@@ -1,6 +1,6 @@
 {
   "repository": "astrapi69/mystic-crypt",
-  "verified_at": "2026-11-23T14:35:34.869000+00:00",
+  "verified_at": "2026-11-30T15:24:05.449648+00:00",
   "tier": "gold",
   "tier_reason": "Coverage 99.85% and mutation score 99.0%, backed by a threshold the build enforces",
   "coverage": {
@@ -8,8 +8,8 @@
     "coverage": 99.85,
     "branch": "develop",
     "is_default_branch": true,
-    "measured_at": "2026-11-21T14:19:55.634676Z",
-    "age_days": 2,
+    "measured_at": "2026-11-30T07:57:44.886161Z",
+    "age_days": 0,
     "source": "https://codecov.io/gh/astrapi69/mystic-crypt"
   },
   "mutation_score": 99.0,
@@ -21,9 +21,9 @@
     "threshold_from": "build.gradle",
     "workflow": ".github/workflows/gradle.yml",
     "run": {
-      "run_id": 44911071643,
-      "head_sha": "02c93df2db7c14e92f5b0706344f42c9a7279d76",
-      "created_at": "2026-11-21T13:53:02Z",
+      "run_id": 46379402303,
+      "head_sha": "075cdf2d53a4b63a8080b14a1e3ce63e24ffe75d",
+      "created_at": "2026-11-30T08:10:21Z",
       "conclusion": "success",
       "event": "push",
       "passing": true,
@@ -58,8 +58,8 @@
     "forks": 6,
     "archived": false,
     "fork": false,
-    "last_push": "2026-11-21T13:53:01Z",
-    "days_since_push": 2,
+    "last_push": "2026-11-30T08:10:21Z",
+    "days_since_push": 0,
     "default_branch": "develop"
   },
   "ci": {
