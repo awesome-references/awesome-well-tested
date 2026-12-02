@@ -1,6 +1,6 @@
 {
   "repository": "php-standard-library/php-standard-library",
-  "verified_at": "2026-11-02T12:30:31.140774+00:00",
+  "verified_at": "2026-11-09T12:54:50.575033+00:00",
   "tier": "gold",
   "tier_reason": "Coverage 96.62% and mutation score 95.74%, backed by an independently hosted report",
   "coverage": {
@@ -9,7 +9,7 @@
     "branch": "6.4.x",
     "is_default_branch": false,
     "measured_at": "2026-10-28T16:08:23Z",
-    "age_days": 4,
+    "age_days": 11,
     "source": "https://coveralls.io/github/php-standard-library/php-standard-library"
   },
   "mutation_score": 95.74,
@@ -56,7 +56,7 @@
     "archived": false,
     "fork": false,
     "last_push": "2026-10-28T15:58:11Z",
-    "days_since_push": 4,
+    "days_since_push": 11,
     "default_branch": "next"
   },
   "ci": {

@@ -44,32 +44,32 @@ projects publish none. It is not worth mistaking for a Gold one.
 | [crypt-api](https://github.com/astrapi69/crypt-api)               | ![Gold](badges/gold.svg)     | 99.39% (master) | >= 95%                          | JUnit 5        | JaCoCo        | PIT           |
 | [mystic-crypt](https://github.com/astrapi69/mystic-crypt)         | ![Gold](badges/gold.svg)     | 99.84%          | >= 99%                          | JUnit 5        | JaCoCo        | PIT           |
 | [gen-tree](https://github.com/astrapi69/gen-tree)                 | ![Gold](badges/gold.svg)     | 98.41%          | >= 95% (97.1% strict, STRONGER) | no             | JaCoCo        | PIT           |
-| [silly-collection](https://github.com/astrapi69/silly-collection) | ![Gold](badges/gold.svg)     | 98.08%          | >= 85% (86.7% strict, DEFAULTS) | no             | JaCoCo        | PIT           |
-| [checksum-up](https://github.com/astrapi69/checksum-up)           | ![Bronze](badges/bronze.svg) | 96.42% (master) | n/a                             | n/a            | JaCoCo        | n/a           |
+| [silly-collection](https://github.com/astrapi69/silly-collection) | ![Gold](badges/gold.svg)     | 99.8%           | >= 95% (98.7% strict, DEFAULTS) | no             | JaCoCo        | PIT           |
+| [checksum-up](https://github.com/astrapi69/checksum-up)           | ![Bronze](badges/bronze.svg) | 96.42% (master) | n/a                             | no             | JaCoCo        | n/a           |
 | [randomizer](https://github.com/astrapi69/randomizer)             | ![Gold](badges/gold.svg)     | 95.74%          | >= 70% (94.2% strict, DEFAULTS) | JUnit 5, jqwik | JaCoCo        | PIT           |
 | [iextrading4j](https://github.com/WojciechZankowski/iextrading4j) | ![Silver](badges/silver.svg) | 96.25% (2024)   | n/a                             | no             | JaCoCo        | PIT           |
-| [checkstyle](https://github.com/checkstyle/checkstyle)            | ![Gold](badges/gold.svg)     | 99.42% (2024)   | >= 99%                          | JUnit 5        | JaCoCo        | PIT           |
-| [cactoos](https://github.com/yegor256/cactoos)                    | ![Silver](badges/silver.svg) | 89.93%          | n/a                             | JUnit 5        | JaCoCo        | PIT           |
+| [checkstyle](https://github.com/checkstyle/checkstyle)            | ![Silver](badges/silver.svg) | 99.42% (2024)   | n/a                             | JUnit 5        | JaCoCo        | PIT           |
+| [cactoos](https://github.com/yegor256/cactoos)                    | ![Silver](badges/silver.svg) | 89.99%          | n/a                             | JUnit 5        | JaCoCo        | PIT           |
 
 ## Python
 
 | Repository                                                                       | Tier                         | Coverage              | Mutation Score        | Param. Tests       | Coverage Tool | Mutation Tool |
 | -------------------------------------------------------------------------------- | ---------------------------- | --------------------- | --------------------- | ------------------ | ------------- | ------------- |
 | [btclib](https://github.com/btclib-org/btclib)                                   | ![Bronze](badges/bronze.svg) | 99.93% (dev)          | n/a                   | pytest, Hypothesis | pytest-cov    | n/a           |
-| [vera](https://github.com/aallan/vera)                                           | ![Silver](badges/silver.svg) | 95.59%                | n/a                   | pytest, Hypothesis | pytest-cov    | mutmut        |
+| [vera](https://github.com/aallan/vera)                                           | ![Silver](badges/silver.svg) | 95.61%                | n/a                   | pytest, Hypothesis | pytest-cov    | mutmut        |
 | [mutmut](https://github.com/boxed/mutmut)                                        | ![Silver](badges/silver.svg) | 81.44% (master, 2024) | n/a                   | no                 | Codecov       | mutmut        |
-| [iommi](https://github.com/iommirocks/iommi)                                     | ![Silver](badges/silver.svg) | 97.8%                 | n/a                   | pytest             | pytest-cov    | mutmut        |
+| [iommi](https://github.com/iommirocks/iommi)                                     | ![Silver](badges/silver.svg) | 97.85%                | n/a                   | pytest             | pytest-cov    | mutmut        |
 | [awesome-well-tested](https://github.com/awesome-references/awesome-well-tested) | ![Silver](badges/silver.svg) | 95.09%                | n/a                   | no                 | coverage.py   | mutmut        |
 | [manuscripta](https://github.com/astrapi69/manuscripta)                          | ![Gold](badges/gold.svg)     | 95.77%                | >= 85% (96.8% strict) | pytest, Hypothesis | pytest-cov    | mutmut        |
 
 ## JavaScript / TypeScript
 
-| Repository                                                                         | Tier                         | Coverage                      | Mutation Score | Param. Tests | Coverage Tool | Mutation Tool |
-| ---------------------------------------------------------------------------------- | ---------------------------- | ----------------------------- | -------------- | ------------ | ------------- | ------------- |
-| [eslint-plugin-boundaries](https://github.com/javierbrea/eslint-plugin-boundaries) | ![Gold](badges/gold.svg)     | 100% (chore/595/keep-babel-7) | 97.5%          | no           | Coveralls     | Stryker       |
-| [castkodi](https://github.com/regseb/castkodi)                                     | ![Gold](badges/gold.svg)     | 100% (2022)                   | 95.57%         | no           | Coveralls     | Stryker       |
-| [gerador-validador-cpf](https://github.com/tiagoporto/gerador-validador-cpf)       | ![Gold](badges/gold.svg)     | 97.19%                        | 88.76%         | no           | Istanbul/nyc  | Stryker       |
-| [accesscontrol](https://github.com/onury/accesscontrol)                            | ![Silver](badges/silver.svg) | 96.87% (2021)                 | n/a            | no           | Istanbul/nyc  | Stryker       |
+| Repository                                                                         | Tier                         | Coverage                        | Mutation Score | Param. Tests | Coverage Tool | Mutation Tool |
+| ---------------------------------------------------------------------------------- | ---------------------------- | ------------------------------- | -------------- | ------------ | ------------- | ------------- |
+| [eslint-plugin-boundaries](https://github.com/javierbrea/eslint-plugin-boundaries) | ![Gold](badges/gold.svg)     | 100% (feat/554/playground-sha…) | 97.55%         | no           | Coveralls     | Stryker       |
+| [castkodi](https://github.com/regseb/castkodi)                                     | ![Gold](badges/gold.svg)     | 100% (2022)                     | 95.57%         | no           | Coveralls     | Stryker       |
+| [gerador-validador-cpf](https://github.com/tiagoporto/gerador-validador-cpf)       | ![Gold](badges/gold.svg)     | 97.19%                          | 88.76%         | no           | Istanbul/nyc  | Stryker       |
+| [accesscontrol](https://github.com/onury/accesscontrol)                            | ![Silver](badges/silver.svg) | 96.87% (2021)                   | n/a            | no           | Istanbul/nyc  | Stryker       |
 
 ## Go
 
@@ -124,9 +124,9 @@ projects publish none. It is not worth mistaking for a Gold one.
 | [flutter_rust_bridge](https://github.com/fzyzcjy/flutter_rust_bridge) | Dart        | ![Bronze](badges/bronze.svg) | 99.22%             | n/a            | no                          | cargo-llvm-cov | n/a           |
 | [kotlin-jdsl](https://github.com/line/kotlin-jdsl)                    | Kotlin      | ![Bronze](badges/bronze.svg) | 91.38%             | n/a            | JUnit 5                     | Kover          | n/a           |
 | [monix](https://github.com/monix/monix)                               | Scala       | ![Bronze](badges/bronze.svg) | 85% (master, 2024) | n/a            | ScalaCheck (property-based) | scoverage      | n/a           |
-| [riverpod](https://github.com/rrousselGit/riverpod)                   | Dart        | ![Bronze](badges/bronze.svg) | 85.69%             | n/a            | no                          | Codecov        | n/a           |
+| [riverpod](https://github.com/rrousselGit/riverpod)                   | Dart        | ![Bronze](badges/bronze.svg) | 86.82%             | n/a            | no                          | Codecov        | n/a           |
 | [skunk](https://github.com/typelevel/skunk)                           | Scala       | ![Bronze](badges/bronze.svg) | 85.16%             | n/a            | ScalaCheck (property-based) | scoverage      | n/a           |
-| [zio-quill](https://github.com/zio/zio-quill)                         | Scala       | ![Bronze](badges/bronze.svg) | 82.57%             | n/a            | no                          | scoverage      | n/a           |
+| [zio-quill](https://github.com/zio/zio-quill)                         | Scala       | ![Bronze](badges/bronze.svg) | 83.69%             | n/a            | no                          | scoverage      | n/a           |
 
 ## How We Verify
 

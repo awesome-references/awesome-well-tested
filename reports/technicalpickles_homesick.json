@@ -1,6 +1,6 @@
 {
   "repository": "technicalpickles/homesick",
-  "verified_at": "2026-11-02T12:29:46.807687+00:00",
+  "verified_at": "2026-11-09T12:54:18.674546+00:00",
   "tier": "silver",
   "tier_reason": "Mutation testing is configured but no mutation score could be established",
   "coverage": {
@@ -9,7 +9,7 @@
     "branch": "master",
     "is_default_branch": true,
     "measured_at": "2020-10-19T07:55:37Z",
-    "age_days": 2205,
+    "age_days": 2212,
     "source": "https://coveralls.io/github/technicalpickles/homesick"
   },
   "mutation_score": null,
@@ -38,7 +38,7 @@
     "archived": false,
     "fork": false,
     "last_push": "2026-07-17T23:04:13Z",
-    "days_since_push": 107,
+    "days_since_push": 114,
     "default_branch": "master"
   },
   "ci": {
