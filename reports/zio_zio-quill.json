@@ -1,6 +1,6 @@
 {
   "repository": "zio/zio-quill",
-  "verified_at": "2026-11-09T12:55:39.569183+00:00",
+  "verified_at": "2026-11-16T12:48:28.808221+00:00",
   "tier": "bronze",
   "tier_reason": "Coverage 83.69% with CI reporting, no mutation testing configured",
   "coverage": {
@@ -8,8 +8,8 @@
     "coverage": 83.69,
     "branch": "master",
     "is_default_branch": true,
-    "measured_at": "2026-11-08T00:57:18.054256Z",
-    "age_days": 1,
+    "measured_at": "2026-11-10T00:32:04.576719Z",
+    "age_days": 6,
     "source": "https://codecov.io/gh/zio/zio-quill"
   },
   "mutation_score": null,
@@ -31,12 +31,12 @@
     "description": "Compile-time Language Integrated Queries for Scala",
     "language": "Scala",
     "license": "Apache-2.0",
-    "stars": 2167,
-    "forks": 355,
+    "stars": 2166,
+    "forks": 356,
     "archived": false,
     "fork": false,
-    "last_push": "2026-11-08T00:40:23Z",
-    "days_since_push": 1,
+    "last_push": "2026-11-11T00:15:34Z",
+    "days_since_push": 5,
     "default_branch": "master"
   },
   "ci": {

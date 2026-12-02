@@ -1,14 +1,14 @@
 {
   "repository": "javierbrea/eslint-plugin-boundaries",
-  "verified_at": "2026-11-09T12:54:01.991842+00:00",
+  "verified_at": "2026-11-16T12:46:49.196780+00:00",
   "tier": "gold",
   "tier_reason": "Coverage 100.0% and mutation score 97.55%, backed by an independently hosted report",
   "coverage": {
     "service": "Coveralls",
     "coverage": 100.0,
-    "branch": "feat/554/playground-share",
+    "branch": "fix/website-headers-playground-engine-failure",
     "is_default_branch": false,
-    "measured_at": "2026-11-09T11:58:26Z",
+    "measured_at": "2026-11-16T12:35:37Z",
     "age_days": 0,
     "source": "https://coveralls.io/github/javierbrea/eslint-plugin-boundaries"
   },
@@ -48,17 +48,18 @@
     "description": "Enforce architectural boundaries in your JavaScript and TypeScript projects",
     "language": "TypeScript",
     "license": "MIT",
-    "stars": 1013,
+    "stars": 1021,
     "forks": 24,
     "archived": false,
     "fork": false,
-    "last_push": "2026-11-09T11:49:31Z",
+    "last_push": "2026-11-16T12:41:56Z",
     "days_since_push": 0,
     "default_branch": "master"
   },
   "ci": {
     "github_actions": [
       "build.yml",
+      "check-pull-request.yml",
       "publish-to-github.yml",
       "publish.yml",
       "test-mutation.yml",

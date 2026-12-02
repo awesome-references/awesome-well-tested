@@ -1,14 +1,14 @@
 {
   "repository": "rrousselGit/riverpod",
-  "verified_at": "2026-11-09T12:55:31.595551+00:00",
+  "verified_at": "2026-11-16T12:48:22.346101+00:00",
   "tier": "bronze",
-  "tier_reason": "Coverage 86.82% with CI reporting, no mutation testing configured",
+  "tier_reason": "Coverage 88.96% with CI reporting, no mutation testing configured",
   "coverage": {
     "service": "Codecov",
-    "coverage": 86.82,
+    "coverage": 88.96,
     "branch": "master",
     "is_default_branch": true,
-    "measured_at": "2026-11-09T10:04:28.862150Z",
+    "measured_at": "2026-11-16T10:06:17.009045Z",
     "age_days": 0,
     "source": "https://codecov.io/gh/rrousselGit/riverpod"
   },
@@ -33,11 +33,11 @@
     "description": "A reactive caching and data-binding framework.   Riverpod makes working with asynchronous code a breeze.",
     "language": "Dart",
     "license": "MIT",
-    "stars": 7420,
-    "forks": 1117,
+    "stars": 7424,
+    "forks": 1119,
     "archived": false,
     "fork": false,
-    "last_push": "2026-11-09T08:05:18Z",
+    "last_push": "2026-11-15T20:39:27Z",
     "days_since_push": 0,
     "default_branch": "master"
   },

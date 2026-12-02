@@ -1,6 +1,6 @@
 {
   "repository": "astrapi69/gen-tree",
-  "verified_at": "2026-11-09T12:50:26.936141+00:00",
+  "verified_at": "2026-11-16T12:43:15.110156+00:00",
   "tier": "gold",
   "tier_reason": "Coverage 98.41% and mutation score 95.0%, backed by a threshold the build enforces",
   "coverage": {
@@ -9,7 +9,7 @@
     "branch": "develop",
     "is_default_branch": true,
     "measured_at": "2026-10-31T16:18:05.005079Z",
-    "age_days": 8,
+    "age_days": 15,
     "source": "https://codecov.io/gh/astrapi69/gen-tree"
   },
   "mutation_score": 95.0,
@@ -96,7 +96,7 @@
     "archived": false,
     "fork": false,
     "last_push": "2026-10-31T16:30:04Z",
-    "days_since_push": 8,
+    "days_since_push": 15,
     "default_branch": "develop"
   },
   "ci": {

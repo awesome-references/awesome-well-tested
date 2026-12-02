@@ -1,15 +1,15 @@
 {
   "repository": "php-standard-library/php-standard-library",
-  "verified_at": "2026-11-09T12:54:50.575033+00:00",
+  "verified_at": "2026-11-16T12:47:40.077994+00:00",
   "tier": "gold",
-  "tier_reason": "Coverage 96.62% and mutation score 95.74%, backed by an independently hosted report",
+  "tier_reason": "Coverage 96.57% and mutation score 95.74%, backed by an independently hosted report",
   "coverage": {
     "service": "Coveralls",
-    "coverage": 96.62,
-    "branch": "6.4.x",
+    "coverage": 96.57,
+    "branch": "ci/ubuntu-tzdata-legacy",
     "is_default_branch": false,
-    "measured_at": "2026-10-28T16:08:23Z",
-    "age_days": 11,
+    "measured_at": "2026-11-10T11:57:42Z",
+    "age_days": 6,
     "source": "https://coveralls.io/github/php-standard-library/php-standard-library"
   },
   "mutation_score": 95.74,
@@ -56,7 +56,7 @@
     "archived": false,
     "fork": false,
     "last_push": "2026-10-28T15:58:11Z",
-    "days_since_push": 11,
+    "days_since_push": 18,
     "default_branch": "next"
   },
   "ci": {

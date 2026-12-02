@@ -1,6 +1,6 @@
 {
   "repository": "astrapi69/checksum-up",
-  "verified_at": "2026-11-09T12:52:58.035271+00:00",
+  "verified_at": "2026-11-16T12:45:45.352508+00:00",
   "tier": "bronze",
   "tier_reason": "Coverage 96.42% with CI reporting, no mutation testing configured",
   "coverage": {
@@ -8,8 +8,8 @@
     "coverage": 96.42,
     "branch": "master",
     "is_default_branch": false,
-    "measured_at": "2026-11-07T08:24:08.981542Z",
-    "age_days": 2,
+    "measured_at": "2026-11-11T06:42:21.165858Z",
+    "age_days": 5,
     "source": "https://codecov.io/gh/astrapi69/checksum-up"
   },
   "mutation_score": null,
@@ -36,14 +36,13 @@
     "forks": 1,
     "archived": false,
     "fork": false,
-    "last_push": "2026-11-07T08:37:37Z",
-    "days_since_push": 2,
+    "last_push": "2026-11-11T07:17:37Z",
+    "days_since_push": 5,
     "default_branch": "develop"
   },
   "ci": {
     "github_actions": [
       "closing-references.yml",
-      "commit-provenance.yml",
       "dependency-submission.yml",
       "gradle.yml",
       "publish.yml",

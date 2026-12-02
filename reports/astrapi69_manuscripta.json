@@ -1,6 +1,6 @@
 {
   "repository": "astrapi69/manuscripta",
-  "verified_at": "2026-11-09T12:53:53.349490+00:00",
+  "verified_at": "2026-11-16T12:46:41.038403+00:00",
   "tier": "gold",
   "tier_reason": "Coverage 95.77% and mutation score 85.0%, backed by a threshold the build enforces",
   "coverage": {
@@ -9,7 +9,7 @@
     "branch": "main",
     "is_default_branch": true,
     "measured_at": "2026-10-17T10:09:12.305475Z",
-    "age_days": 23,
+    "age_days": 30,
     "source": "https://codecov.io/gh/astrapi69/manuscripta"
   },
   "mutation_score": 85.0,
@@ -21,9 +21,9 @@
     "threshold_from": "pyproject.toml",
     "workflow": ".github/workflows/mutation.yml",
     "run": {
-      "run_id": 42468617253,
-      "head_sha": "321646ea1498492420b087c593329be2487369a1",
-      "created_at": "2026-11-08T09:46:50Z",
+      "run_id": 43849557939,
+      "head_sha": "1b15b17123cd04f4fbbd404080f5826b33be2e4c",
+      "created_at": "2026-11-16T10:31:03Z",
       "conclusion": "success",
       "event": "schedule",
       "passing": true,
@@ -34,15 +34,15 @@
     "passing": true
   },
   "mutation_context": {
-    "run_id": 42468617253,
-    "artifact_id": 13612254788,
-    "expires_at": "2027-02-06T09:46:51Z",
+    "run_id": 43849557939,
+    "artifact_id": 14217890128,
+    "expires_at": "2027-02-14T10:31:03Z",
     "valid": true,
     "context": {
       "schema_version": "1.0",
       "repository": "astrapi69/manuscripta",
-      "commit": "321646ea1498492420b087c593329be2487369a1",
-      "measured_at": "2026-11-08T09:52:35Z",
+      "commit": "1b15b17123cd04f4fbbd404080f5826b33be2e4c",
+      "measured_at": "2026-11-16T10:37:27Z",
       "run_type": "full",
       "tool": {
         "name": "mutmut",
@@ -122,7 +122,7 @@
     "forks": 0,
     "archived": false,
     "fork": false,
-    "last_push": "2026-11-09T10:53:54Z",
+    "last_push": "2026-11-16T10:37:34Z",
     "days_since_push": 0,
     "default_branch": "main"
   },

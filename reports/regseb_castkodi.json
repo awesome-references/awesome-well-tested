@@ -1,6 +1,6 @@
 {
   "repository": "regseb/castkodi",
-  "verified_at": "2026-11-09T12:54:05.154720+00:00",
+  "verified_at": "2026-11-16T12:46:52.853381+00:00",
   "tier": "gold",
   "tier_reason": "Coverage 100.0% and mutation score 95.57%, backed by an independently hosted report",
   "coverage": {
@@ -9,7 +9,7 @@
     "branch": "main",
     "is_default_branch": true,
     "measured_at": "2022-05-20T04:29:28Z",
-    "age_days": 1634,
+    "age_days": 1641,
     "source": "https://coveralls.io/github/regseb/castkodi"
   },
   "mutation_score": 95.57,
@@ -52,8 +52,8 @@
     "forks": 29,
     "archived": false,
     "fork": false,
-    "last_push": "2026-11-01T23:55:56Z",
-    "days_since_push": 7,
+    "last_push": "2026-11-15T11:05:46Z",
+    "days_since_push": 1,
     "default_branch": "main"
   },
   "ci": {

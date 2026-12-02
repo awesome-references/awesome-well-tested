@@ -1,6 +1,6 @@
 {
   "repository": "dkubb/memoizable",
-  "verified_at": "2026-11-09T12:54:15.385303+00:00",
+  "verified_at": "2026-11-16T12:47:03.747682+00:00",
   "tier": "silver",
   "tier_reason": "Mutation testing is configured but no mutation score could be established",
   "coverage": {
@@ -9,7 +9,7 @@
     "branch": "upgrade/dependencies",
     "is_default_branch": false,
     "measured_at": "2020-10-16T13:17:16Z",
-    "age_days": 2214,
+    "age_days": 2221,
     "source": "https://coveralls.io/github/dkubb/memoizable"
   },
   "mutation_score": null,
@@ -31,12 +31,12 @@
     "description": "Memoize method return values",
     "language": "Ruby",
     "license": "MIT",
-    "stars": 112,
+    "stars": 113,
     "forks": 12,
     "archived": false,
     "fork": false,
     "last_push": "2026-11-04T19:19:37Z",
-    "days_since_push": 4,
+    "days_since_push": 11,
     "default_branch": "main"
   },
   "ci": {

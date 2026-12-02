@@ -1,6 +1,6 @@
 {
   "repository": "MobileNativeFoundation/Store",
-  "verified_at": "2026-11-09T12:55:05.110833+00:00",
+  "verified_at": "2026-11-16T12:47:54.048967+00:00",
   "tier": "bronze",
   "tier_reason": "Coverage 83.53% with CI reporting, no mutation testing configured",
   "coverage": {
@@ -8,8 +8,8 @@
     "coverage": 83.53,
     "branch": "main",
     "is_default_branch": true,
-    "measured_at": "2026-11-06T02:02:51.193982Z",
-    "age_days": 3,
+    "measured_at": "2026-11-11T08:12:29.328219Z",
+    "age_days": 5,
     "source": "https://codecov.io/gh/MobileNativeFoundation/Store"
   },
   "mutation_score": null,
@@ -31,12 +31,12 @@
     "description": "A library for reading and writing data that lives in network, disk, and memory.",
     "language": "Kotlin",
     "license": "Apache-2.0",
-    "stars": 3427,
-    "forks": 214,
+    "stars": 3428,
+    "forks": 213,
     "archived": false,
     "fork": false,
-    "last_push": "2026-11-06T18:26:30Z",
-    "days_since_push": 2,
+    "last_push": "2026-11-11T08:06:30Z",
+    "days_since_push": 5,
     "default_branch": "main"
   },
   "ci": {

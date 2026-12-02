@@ -1,15 +1,15 @@
 {
   "repository": "iommirocks/iommi",
-  "verified_at": "2026-11-09T12:53:46.207728+00:00",
+  "verified_at": "2026-11-16T12:46:32.885111+00:00",
   "tier": "silver",
   "tier_reason": "Mutation testing is configured but no mutation score could be established",
   "coverage": {
     "service": "Codecov",
-    "coverage": 97.85,
+    "coverage": 97.9,
     "branch": "master",
     "is_default_branch": true,
-    "measured_at": "2026-11-09T06:21:22.388059Z",
-    "age_days": 0,
+    "measured_at": "2026-11-14T07:43:22.998646Z",
+    "age_days": 2,
     "source": "https://codecov.io/gh/iommirocks/iommi"
   },
   "mutation_score": null,
@@ -40,8 +40,8 @@
     "forks": 70,
     "archived": false,
     "fork": false,
-    "last_push": "2026-11-09T06:20:32Z",
-    "days_since_push": 0,
+    "last_push": "2026-11-14T07:42:35Z",
+    "days_since_push": 2,
     "default_branch": "master"
   },
   "ci": {
