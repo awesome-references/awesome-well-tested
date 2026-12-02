@@ -1,6 +1,6 @@
 {
   "repository": "php-standard-library/php-standard-library",
-  "verified_at": "2026-11-16T12:47:40.077994+00:00",
+  "verified_at": "2026-11-23T14:42:16.754748+00:00",
   "tier": "gold",
   "tier_reason": "Coverage 96.57% and mutation score 95.74%, backed by an independently hosted report",
   "coverage": {
@@ -9,7 +9,7 @@
     "branch": "ci/ubuntu-tzdata-legacy",
     "is_default_branch": false,
     "measured_at": "2026-11-10T11:57:42Z",
-    "age_days": 6,
+    "age_days": 13,
     "source": "https://coveralls.io/github/php-standard-library/php-standard-library"
   },
   "mutation_score": 95.74,
@@ -51,12 +51,12 @@
     "description": "PHP Standard Library",
     "language": "PHP",
     "license": "MIT",
-    "stars": 1570,
+    "stars": 1569,
     "forks": 94,
     "archived": false,
     "fork": false,
     "last_push": "2026-10-28T15:58:11Z",
-    "days_since_push": 18,
+    "days_since_push": 25,
     "default_branch": "next"
   },
   "ci": {

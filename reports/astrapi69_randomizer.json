@@ -1,6 +1,6 @@
 {
   "repository": "astrapi69/randomizer",
-  "verified_at": "2026-11-16T12:45:50.290081+00:00",
+  "verified_at": "2026-11-23T14:39:30.458869+00:00",
   "tier": "gold",
   "tier_reason": "Coverage 95.74% and mutation score 70.0%, backed by a threshold the build enforces",
   "coverage": {
@@ -8,8 +8,8 @@
     "coverage": 95.74,
     "branch": "develop",
     "is_default_branch": true,
-    "measured_at": "2026-11-07T08:45:12.873576Z",
-    "age_days": 9,
+    "measured_at": "2026-11-20T16:52:43.864997Z",
+    "age_days": 2,
     "source": "https://codecov.io/gh/astrapi69/randomizer"
   },
   "mutation_score": 70.0,
@@ -21,9 +21,9 @@
     "threshold_from": "build.gradle",
     "workflow": ".github/workflows/gradle.yml",
     "run": {
-      "run_id": 42357099380,
-      "head_sha": "1eef8fba34550d566afeb6fefd5948959bd42b36",
-      "created_at": "2026-11-07T08:49:26Z",
+      "run_id": 44781478830,
+      "head_sha": "6d593cae66899b7c25684a0e0c8d82c8779f0a04",
+      "created_at": "2026-11-20T17:15:10Z",
       "conclusion": "success",
       "event": "push",
       "passing": true,
@@ -34,15 +34,15 @@
     "passing": true
   },
   "mutation_context": {
-    "run_id": 42357099380,
-    "artifact_id": 13567594314,
-    "expires_at": "2027-02-05T08:49:27Z",
+    "run_id": 44781478830,
+    "artifact_id": 14651268860,
+    "expires_at": "2027-02-18T17:15:10Z",
     "valid": true,
     "context": {
       "schema_version": "1.0",
       "repository": "astrapi69/randomizer",
-      "commit": "1eef8fba34550d566afeb6fefd5948959bd42b36",
-      "measured_at": "2026-11-07T08:51:13Z",
+      "commit": "6d593cae66899b7c25684a0e0c8d82c8779f0a04",
+      "measured_at": "2026-11-20T17:15:42Z",
       "run_type": "full",
       "tool": {
         "name": "pitest",
@@ -104,8 +104,8 @@
     "forks": 1,
     "archived": false,
     "fork": false,
-    "last_push": "2026-11-07T08:49:26Z",
-    "days_since_push": 9,
+    "last_push": "2026-11-20T17:15:09Z",
+    "days_since_push": 2,
     "default_branch": "develop"
   },
   "ci": {

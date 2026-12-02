@@ -1,6 +1,6 @@
 {
   "repository": "Automattic/stream-builder",
-  "verified_at": "2026-11-16T12:47:48.166785+00:00",
+  "verified_at": "2026-11-23T14:42:30.261795+00:00",
   "tier": "silver",
   "tier_reason": "Mutation testing is configured but no mutation score could be established",
   "coverage": {
@@ -9,7 +9,7 @@
     "branch": "main",
     "is_default_branch": true,
     "measured_at": "2026-10-15T13:54:44Z",
-    "age_days": 31,
+    "age_days": 39,
     "source": "https://coveralls.io/github/Automattic/stream-builder"
   },
   "mutation_score": null,
@@ -41,7 +41,7 @@
     "archived": false,
     "fork": false,
     "last_push": "2026-10-15T13:54:23Z",
-    "days_since_push": 31,
+    "days_since_push": 39,
     "default_branch": "main"
   },
   "ci": {

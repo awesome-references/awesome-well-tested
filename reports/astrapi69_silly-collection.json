@@ -1,6 +1,6 @@
 {
   "repository": "astrapi69/silly-collection",
-  "verified_at": "2026-11-16T12:43:20.431354+00:00",
+  "verified_at": "2026-11-23T14:35:48.784729+00:00",
   "tier": "gold",
   "tier_reason": "Coverage 99.87% and mutation score 95.0%, backed by a threshold the build enforces",
   "coverage": {
@@ -8,8 +8,8 @@
     "coverage": 99.87,
     "branch": "develop",
     "is_default_branch": true,
-    "measured_at": "2026-11-12T10:46:01.134513Z",
-    "age_days": 4,
+    "measured_at": "2026-11-20T17:37:46.043354Z",
+    "age_days": 2,
     "source": "https://codecov.io/gh/astrapi69/silly-collection"
   },
   "mutation_score": 95.0,
@@ -21,9 +21,9 @@
     "threshold_from": "build.gradle",
     "workflow": ".github/workflows/mutation-testing.yml",
     "run": {
-      "run_id": 43203784267,
-      "head_sha": "754475e437abba3184daa4c1d8a3b205682f2077",
-      "created_at": "2026-11-12T10:49:45Z",
+      "run_id": 44785381669,
+      "head_sha": "4db449542453d135831483ba24883ed8c114a142",
+      "created_at": "2026-11-20T17:39:29Z",
       "conclusion": "success",
       "event": "push",
       "passing": true,
@@ -35,15 +35,15 @@
     "passing": true
   },
   "mutation_context": {
-    "run_id": 43203784267,
-    "artifact_id": 13937230426,
-    "expires_at": "2027-02-10T10:49:45Z",
+    "run_id": 44785381669,
+    "artifact_id": 14653163944,
+    "expires_at": "2027-02-18T17:39:29Z",
     "valid": true,
     "context": {
       "schema_version": "1.0",
       "repository": "astrapi69/silly-collection",
-      "commit": "754475e437abba3184daa4c1d8a3b205682f2077",
-      "measured_at": "2026-11-12T10:52:32Z",
+      "commit": "4db449542453d135831483ba24883ed8c114a142",
+      "measured_at": "2026-11-20T17:41:45Z",
       "run_type": "full",
       "tool": {
         "name": "pitest",
@@ -96,8 +96,8 @@
     "forks": 3,
     "archived": false,
     "fork": false,
-    "last_push": "2026-11-12T10:49:44Z",
-    "days_since_push": 4,
+    "last_push": "2026-11-20T17:39:28Z",
+    "days_since_push": 2,
     "default_branch": "develop"
   },
   "ci": {

@@ -1,14 +1,14 @@
 {
   "repository": "yegor256/cactoos",
-  "verified_at": "2026-11-16T12:46:14.844081+00:00",
+  "verified_at": "2026-11-23T14:40:04.569388+00:00",
   "tier": "silver",
   "tier_reason": "Mutation testing is configured but no mutation score could be established",
   "coverage": {
     "service": "Codecov",
-    "coverage": 90.0,
+    "coverage": 90.1,
     "branch": "master",
     "is_default_branch": true,
-    "measured_at": "2026-11-14T20:39:56.908095Z",
+    "measured_at": "2026-11-22T03:21:55.523778Z",
     "age_days": 1,
     "source": "https://codecov.io/gh/yegor256/cactoos"
   },
@@ -36,12 +36,12 @@
     "description": "Object-Oriented Java primitives, as an alternative to Google Guava and Apache Commons",
     "language": "Java",
     "license": "MIT",
-    "stars": 780,
-    "forks": 179,
+    "stars": 779,
+    "forks": 180,
     "archived": false,
     "fork": false,
-    "last_push": "2026-11-16T12:27:12Z",
-    "days_since_push": 0,
+    "last_push": "2026-11-22T03:58:07Z",
+    "days_since_push": 1,
     "default_branch": "master"
   },
   "ci": {

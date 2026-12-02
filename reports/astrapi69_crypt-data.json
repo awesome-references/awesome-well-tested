@@ -1,6 +1,6 @@
 {
   "repository": "astrapi69/crypt-data",
-  "verified_at": "2026-11-16T12:42:59.558112+00:00",
+  "verified_at": "2026-11-23T14:35:20.055239+00:00",
   "tier": "gold",
   "tier_reason": "Coverage 100.0% and mutation score 95.0%, backed by a threshold the build enforces",
   "coverage": {
@@ -8,8 +8,8 @@
     "coverage": 100.0,
     "branch": "develop",
     "is_default_branch": true,
-    "measured_at": "2026-11-14T15:36:03.850827Z",
-    "age_days": 1,
+    "measured_at": "2026-11-20T16:53:04.329008Z",
+    "age_days": 2,
     "source": "https://codecov.io/gh/astrapi69/crypt-data"
   },
   "mutation_score": 95.0,
@@ -21,9 +21,9 @@
     "threshold_from": "build.gradle",
     "workflow": ".github/workflows/gradle.yml",
     "run": {
-      "run_id": 43613626955,
-      "head_sha": "0abfe8a16f78f897b7203bf5856f08081825f589",
-      "created_at": "2026-11-14T16:04:54Z",
+      "run_id": 44779388634,
+      "head_sha": "c45edbdf6797b55449a09074b4235b5aa7ec86ac",
+      "created_at": "2026-11-20T17:02:41Z",
       "conclusion": "success",
       "event": "push",
       "passing": true,
@@ -58,8 +58,8 @@
     "forks": 1,
     "archived": false,
     "fork": false,
-    "last_push": "2026-11-14T16:04:53Z",
-    "days_since_push": 1,
+    "last_push": "2026-11-20T17:02:40Z",
+    "days_since_push": 2,
     "default_branch": "develop"
   },
   "ci": {

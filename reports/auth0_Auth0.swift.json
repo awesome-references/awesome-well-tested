@@ -1,6 +1,6 @@
 {
   "repository": "auth0/Auth0.swift",
-  "verified_at": "2026-11-16T12:47:57.607455+00:00",
+  "verified_at": "2026-11-23T14:42:45.962649+00:00",
   "tier": "bronze",
   "tier_reason": "Coverage 91.26% with CI reporting, no mutation testing configured",
   "coverage": {
@@ -8,7 +8,7 @@
     "coverage": 91.26,
     "branch": "master",
     "is_default_branch": true,
-    "measured_at": "2026-11-16T11:21:48.496423Z",
+    "measured_at": "2026-11-23T12:04:18.599737Z",
     "age_days": 0,
     "source": "https://codecov.io/gh/auth0/Auth0.swift"
   },
@@ -35,7 +35,7 @@
     "forks": 270,
     "archived": false,
     "fork": false,
-    "last_push": "2026-11-16T09:08:09Z",
+    "last_push": "2026-11-23T12:13:26Z",
     "days_since_push": 0,
     "default_branch": "master"
   },

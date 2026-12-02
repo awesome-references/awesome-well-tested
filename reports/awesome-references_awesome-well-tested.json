@@ -1,6 +1,6 @@
 {
   "repository": "awesome-references/awesome-well-tested",
-  "verified_at": "2026-11-16T12:46:35.788095+00:00",
+  "verified_at": "2026-11-23T14:40:43.211769+00:00",
   "tier": "silver",
   "tier_reason": "Mutation testing is configured but no mutation score could be established",
   "coverage": {
@@ -9,7 +9,7 @@
     "branch": "main",
     "is_default_branch": true,
     "measured_at": "2026-10-17T14:09:00Z",
-    "age_days": 29,
+    "age_days": 37,
     "source": "https://coveralls.io/github/awesome-references/awesome-well-tested"
   },
   "mutation_score": null,
@@ -35,8 +35,8 @@
     "forks": 0,
     "archived": false,
     "fork": false,
-    "last_push": "2026-11-09T12:55:40Z",
-    "days_since_push": 6,
+    "last_push": "2026-11-16T12:48:45Z",
+    "days_since_push": 7,
     "default_branch": "main"
   },
   "ci": {
