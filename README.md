@@ -9,7 +9,9 @@ figure exists, is above 80%, and was read from a service rather than taken on
 trust. It makes no claim that the tests assert anything, which is the point the
 list opens with. Silver says the project runs mutation testing, which is the
 only widely available way to find out. Gold says a mutation score is high *and*
-comes from somewhere the repository does not control.
+is more than the repository's own word: it is stored at a URL the repository
+does not control, or the repository's build fails below it and its latest run
+is green.
 
 A Bronze entry is worth listing because a published figure is checkable and most
 projects publish none. It is not worth mistaking for a Gold one.
