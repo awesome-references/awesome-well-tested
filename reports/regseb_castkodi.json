@@ -1,6 +1,6 @@
 {
   "repository": "regseb/castkodi",
-  "verified_at": "2026-10-26T10:12:42.729617+00:00",
+  "verified_at": "2026-11-02T12:29:28.302313+00:00",
   "tier": "gold",
   "tier_reason": "Coverage 100.0% and mutation score 95.57%, backed by an independently hosted report",
   "coverage": {
@@ -9,7 +9,7 @@
     "branch": "main",
     "is_default_branch": true,
     "measured_at": "2022-05-20T04:29:28Z",
-    "age_days": 1620,
+    "age_days": 1627,
     "source": "https://coveralls.io/github/regseb/castkodi"
   },
   "mutation_score": 95.57,
@@ -48,12 +48,12 @@
     "description": "WebExtension to cast videos and music to Kodi.",
     "language": "JavaScript",
     "license": "MIT",
-    "stars": 134,
+    "stars": 135,
     "forks": 29,
     "archived": false,
     "fork": false,
-    "last_push": "2026-10-23T17:30:11Z",
-    "days_since_push": 2,
+    "last_push": "2026-11-01T23:55:56Z",
+    "days_since_push": 0,
     "default_branch": "main"
   },
   "ci": {

@@ -1,6 +1,6 @@
 {
   "repository": "fzyzcjy/flutter_rust_bridge",
-  "verified_at": "2026-10-26T10:14:18.612205+00:00",
+  "verified_at": "2026-11-02T12:31:19.028066+00:00",
   "tier": "bronze",
   "tier_reason": "Coverage 99.22% with CI reporting, no mutation testing configured",
   "coverage": {
@@ -8,7 +8,7 @@
     "coverage": 99.22,
     "branch": "master",
     "is_default_branch": true,
-    "measured_at": "2026-10-26T06:10:07.242337Z",
+    "measured_at": "2026-11-02T07:24:08.806441Z",
     "age_days": 0,
     "source": "https://codecov.io/gh/fzyzcjy/flutter_rust_bridge"
   },
@@ -31,12 +31,12 @@
     "description": "Flutter/Dart <-> Rust binding generator, feature-rich, but seamless and simple.",
     "language": "Dart",
     "license": "MIT",
-    "stars": 5467,
-    "forks": 424,
+    "stars": 5476,
+    "forks": 425,
     "archived": false,
     "fork": false,
-    "last_push": "2026-10-19T14:53:44Z",
-    "days_since_push": 6,
+    "last_push": "2026-11-02T12:20:38Z",
+    "days_since_push": 0,
     "default_branch": "master"
   },
   "ci": {

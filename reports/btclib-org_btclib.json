@@ -1,6 +1,6 @@
 {
   "repository": "btclib-org/btclib",
-  "verified_at": "2026-10-26T10:12:08.911012+00:00",
+  "verified_at": "2026-11-02T12:28:49.038562+00:00",
   "tier": "bronze",
   "tier_reason": "Coverage 99.93% with CI reporting, no mutation testing configured",
   "coverage": {
@@ -9,7 +9,7 @@
     "branch": "dev",
     "is_default_branch": false,
     "measured_at": "2026-07-29T22:30:57Z",
-    "age_days": 88,
+    "age_days": 95,
     "source": "https://coveralls.io/github/btclib-org/btclib"
   },
   "mutation_score": null,
@@ -40,11 +40,11 @@
     "description": "A Python library for 'bitcoin cryptography'",
     "language": "Python",
     "license": "MIT",
-    "stars": 113,
-    "forks": 51,
+    "stars": 116,
+    "forks": 55,
     "archived": false,
     "fork": false,
-    "last_push": "2026-10-26T07:19:12Z",
+    "last_push": "2026-11-02T12:08:13Z",
     "days_since_push": 0,
     "default_branch": "main"
   },

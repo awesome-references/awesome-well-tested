@@ -1,6 +1,6 @@
 {
   "repository": "Instagram/IGListKit",
-  "verified_at": "2026-10-26T10:13:53.823149+00:00",
+  "verified_at": "2026-11-02T12:30:49.022222+00:00",
   "tier": "bronze",
   "tier_reason": "Coverage 98.75% with CI reporting, no mutation testing configured",
   "coverage": {
@@ -9,7 +9,7 @@
     "branch": "main",
     "is_default_branch": true,
     "measured_at": "2026-10-23T17:33:42Z",
-    "age_days": 2,
+    "age_days": 9,
     "source": "https://coveralls.io/github/Instagram/IGListKit"
   },
   "mutation_score": null,
@@ -24,12 +24,12 @@
     "description": "A data-driven UICollectionView framework for building fast and flexible lists.",
     "language": "Objective-C",
     "license": "MIT",
-    "stars": 13080,
+    "stars": 13082,
     "forks": 1540,
     "archived": false,
     "fork": false,
     "last_push": "2026-10-23T17:25:54Z",
-    "days_since_push": 2,
+    "days_since_push": 9,
     "default_branch": "main"
   },
   "ci": {

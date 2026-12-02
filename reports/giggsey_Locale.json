@@ -1,6 +1,6 @@
 {
   "repository": "giggsey/Locale",
-  "verified_at": "2026-10-26T10:13:14.915349+00:00",
+  "verified_at": "2026-11-02T12:30:04.444372+00:00",
   "tier": "gold",
   "tier_reason": "Coverage 100.0% and mutation score 92.0%, backed by a threshold the build enforces",
   "coverage": {
@@ -9,7 +9,7 @@
     "branch": "1.9",
     "is_default_branch": false,
     "measured_at": "2020-07-07T11:21:17Z",
-    "age_days": 2301,
+    "age_days": 2309,
     "source": "https://coveralls.io/github/giggsey/Locale"
   },
   "mutation_score": 92.0,
@@ -53,12 +53,12 @@
     "description": null,
     "language": "PHP",
     "license": "MIT",
-    "stars": 631,
-    "forks": 11,
+    "stars": 632,
+    "forks": 12,
     "archived": false,
     "fork": false,
     "last_push": "2026-10-22T19:33:00Z",
-    "days_since_push": 3,
+    "days_since_push": 10,
     "default_branch": "master"
   },
   "ci": {
