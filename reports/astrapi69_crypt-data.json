@@ -1,6 +1,6 @@
 {
   "repository": "astrapi69/crypt-data",
-  "verified_at": "2026-10-19T09:52:17.150025+00:00",
+  "verified_at": "2026-10-26T10:05:27.944095+00:00",
   "tier": "gold",
   "tier_reason": "Coverage 100.0% and mutation score 95.0%, backed by a threshold the build enforces",
   "coverage": {
@@ -9,7 +9,7 @@
     "branch": "develop",
     "is_default_branch": true,
     "measured_at": "2026-10-17T12:00:59.140559Z",
-    "age_days": 1,
+    "age_days": 8,
     "source": "https://codecov.io/gh/astrapi69/crypt-data"
   },
   "mutation_score": 95.0,
@@ -59,7 +59,7 @@
     "archived": false,
     "fork": false,
     "last_push": "2026-10-17T12:01:09Z",
-    "days_since_push": 1,
+    "days_since_push": 8,
     "default_branch": "develop"
   },
   "ci": {

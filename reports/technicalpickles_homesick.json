@@ -1,6 +1,6 @@
 {
   "repository": "technicalpickles/homesick",
-  "verified_at": "2026-10-19T09:59:19.683840+00:00",
+  "verified_at": "2026-10-26T10:12:59.603985+00:00",
   "tier": "silver",
   "tier_reason": "Mutation testing is configured but no mutation score could be established",
   "coverage": {
@@ -9,7 +9,7 @@
     "branch": "master",
     "is_default_branch": true,
     "measured_at": "2020-10-19T07:55:37Z",
-    "age_days": 2191,
+    "age_days": 2198,
     "source": "https://coveralls.io/github/technicalpickles/homesick"
   },
   "mutation_score": null,
@@ -33,12 +33,12 @@
     "description": "Your home directory is your castle. Don't leave your dotfiles behind.",
     "language": "Ruby",
     "license": "MIT",
-    "stars": 2455,
+    "stars": 2456,
     "forks": 128,
     "archived": false,
     "fork": false,
     "last_push": "2026-07-17T23:04:13Z",
-    "days_since_push": 93,
+    "days_since_push": 100,
     "default_branch": "master"
   },
   "ci": {

@@ -1,15 +1,15 @@
 {
   "repository": "yegor256/cactoos",
-  "verified_at": "2026-10-19T09:58:04.311064+00:00",
+  "verified_at": "2026-10-26T10:11:59.697129+00:00",
   "tier": "silver",
   "tier_reason": "Mutation testing is configured but no mutation score could be established",
   "coverage": {
     "service": "Codecov",
-    "coverage": 89.78,
+    "coverage": 89.81,
     "branch": "master",
     "is_default_branch": true,
-    "measured_at": "2026-10-19T03:59:21.376355Z",
-    "age_days": 0,
+    "measured_at": "2026-10-22T09:26:03.234396Z",
+    "age_days": 4,
     "source": "https://codecov.io/gh/yegor256/cactoos"
   },
   "mutation_score": null,
@@ -40,7 +40,7 @@
     "forks": 178,
     "archived": false,
     "fork": false,
-    "last_push": "2026-10-19T03:52:24Z",
+    "last_push": "2026-10-26T01:59:56Z",
     "days_since_push": 0,
     "default_branch": "master"
   },

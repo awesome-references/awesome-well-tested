@@ -1,6 +1,6 @@
 {
   "repository": "astrapi69/checksum-up",
-  "verified_at": "2026-10-19T09:57:22.145671+00:00",
+  "verified_at": "2026-10-26T10:11:25.867477+00:00",
   "tier": "bronze",
   "tier_reason": "Coverage 96.42% with CI reporting, no mutation testing configured",
   "coverage": {
@@ -9,7 +9,7 @@
     "branch": "master",
     "is_default_branch": false,
     "measured_at": "2026-10-17T12:01:19.303614Z",
-    "age_days": 1,
+    "age_days": 8,
     "source": "https://codecov.io/gh/astrapi69/checksum-up"
   },
   "mutation_score": null,
@@ -17,15 +17,7 @@
   "mutation_dashboard": null,
   "mutation_ci_enforced": null,
   "mutation_context": null,
-  "parameterized_tests": {
-    "frameworks": [],
-    "detected": false,
-    "language": "Java",
-    "terms_tried": 4,
-    "terms_available": 8,
-    "complete": true,
-    "source": "tree-scan"
-  },
+  "parameterized_tests": null,
   "issues": null,
   "metadata": {
     "full_name": "astrapi69/checksum-up",
@@ -37,7 +29,7 @@
     "archived": false,
     "fork": false,
     "last_push": "2026-10-17T12:01:25Z",
-    "days_since_push": 1,
+    "days_since_push": 8,
     "default_branch": "develop"
   },
   "ci": {

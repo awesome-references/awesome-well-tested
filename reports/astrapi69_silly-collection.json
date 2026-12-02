@@ -1,6 +1,6 @@
 {
   "repository": "astrapi69/silly-collection",
-  "verified_at": "2026-10-19T09:52:41.780576+00:00",
+  "verified_at": "2026-10-26T10:05:52.262873+00:00",
   "tier": "gold",
   "tier_reason": "Coverage 98.08% and mutation score 85.0%, backed by a threshold the build enforces",
   "coverage": {
@@ -9,7 +9,7 @@
     "branch": "develop",
     "is_default_branch": true,
     "measured_at": "2026-10-17T12:06:03.917212Z",
-    "age_days": 1,
+    "age_days": 8,
     "source": "https://codecov.io/gh/astrapi69/silly-collection"
   },
   "mutation_score": 85.0,
@@ -96,7 +96,7 @@
     "archived": false,
     "fork": false,
     "last_push": "2026-10-17T12:08:09Z",
-    "days_since_push": 1,
+    "days_since_push": 8,
     "default_branch": "develop"
   },
   "ci": {
