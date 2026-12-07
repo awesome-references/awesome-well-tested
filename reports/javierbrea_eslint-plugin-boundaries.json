@@ -1,6 +1,6 @@
 {
   "repository": "javierbrea/eslint-plugin-boundaries",
-  "verified_at": "2026-11-30T15:27:58.446612+00:00",
+  "verified_at": "2026-12-07T15:23:59.726074+00:00",
   "tier": "gold",
   "tier_reason": "Coverage 100.0% and mutation score 97.72%, backed by an independently hosted report",
   "coverage": {
@@ -8,8 +8,8 @@
     "coverage": 100.0,
     "branch": "renovate/all-minor",
     "is_default_branch": false,
-    "measured_at": "2026-11-30T05:13:50Z",
-    "age_days": 0,
+    "measured_at": "2026-12-01T01:55:09Z",
+    "age_days": 6,
     "source": "https://coveralls.io/github/javierbrea/eslint-plugin-boundaries"
   },
   "mutation_score": 97.72,
@@ -49,12 +49,12 @@
     "description": "Enforce architectural boundaries in your JavaScript and TypeScript projects",
     "language": "TypeScript",
     "license": "MIT",
-    "stars": 1026,
+    "stars": 1030,
     "forks": 23,
     "archived": false,
     "fork": false,
-    "last_push": "2026-11-30T05:06:06Z",
-    "days_since_push": 0,
+    "last_push": "2026-12-01T01:48:06Z",
+    "days_since_push": 6,
     "default_branch": "master"
   },
   "ci": {

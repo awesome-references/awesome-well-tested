@@ -1,15 +1,15 @@
 {
   "repository": "astrapi69/manuscripta",
-  "verified_at": "2026-11-30T15:27:48.068743+00:00",
+  "verified_at": "2026-12-07T15:23:50.025004+00:00",
   "tier": "gold",
-  "tier_reason": "Coverage 95.77% and mutation score 85.0%, backed by a threshold the build enforces",
+  "tier_reason": "Coverage 96.05% and mutation score 85.0%, backed by a threshold the build enforces",
   "coverage": {
     "service": "Codecov",
-    "coverage": 95.77,
+    "coverage": 96.05,
     "branch": "main",
     "is_default_branch": true,
-    "measured_at": "2026-11-29T15:16:53.659948Z",
-    "age_days": 1,
+    "measured_at": "2026-12-05T10:19:50.290257Z",
+    "age_days": 2,
     "source": "https://codecov.io/gh/astrapi69/manuscripta"
   },
   "mutation_score": 85.0,
@@ -21,9 +21,9 @@
     "threshold_from": "pyproject.toml",
     "workflow": ".github/workflows/mutation.yml",
     "run": {
-      "run_id": 46422276083,
-      "head_sha": "a4d088146626b17e35b80b7e226d9648eecc9900",
-      "created_at": "2026-11-30T12:49:08Z",
+      "run_id": 47821023367,
+      "head_sha": "155db033f6d1f1176186b4e99215077af53c9f10",
+      "created_at": "2026-12-07T12:31:49Z",
       "conclusion": "success",
       "event": "schedule",
       "passing": true,
@@ -34,15 +34,15 @@
     "passing": true
   },
   "mutation_context": {
-    "run_id": 46422276083,
-    "artifact_id": 15379392846,
-    "expires_at": "2027-02-28T12:49:08Z",
+    "run_id": 47821023367,
+    "artifact_id": 16059678185,
+    "expires_at": "2027-03-07T12:31:50Z",
     "valid": true,
     "context": {
       "schema_version": "1.0",
       "repository": "astrapi69/manuscripta",
-      "commit": "a4d088146626b17e35b80b7e226d9648eecc9900",
-      "measured_at": "2026-11-30T12:54:34Z",
+      "commit": "155db033f6d1f1176186b4e99215077af53c9f10",
+      "measured_at": "2026-12-07T12:37:49Z",
       "run_type": "full",
       "tool": {
         "name": "mutmut",
@@ -76,9 +76,9 @@
         "excludes": []
       },
       "results": {
-        "total": 5728,
-        "killed": 5121,
-        "survived": 172,
+        "total": 5819,
+        "killed": 5199,
+        "survived": 185,
         "no_coverage": 0,
         "timed_out": 0,
         "errors": 0,
@@ -86,9 +86,9 @@
         "equivalent": 435
       },
       "metrics": {
-        "tool_score": 0.894,
-        "strict_score": 0.9675,
-        "test_strength": 0.894,
+        "tool_score": 0.8935,
+        "strict_score": 0.9656,
+        "test_strength": 0.8935,
         "timeout_ratio": 0.0,
         "error_ratio": 0.0
       }
@@ -122,13 +122,14 @@
     "forks": 0,
     "archived": false,
     "fork": false,
-    "last_push": "2026-11-30T12:54:38Z",
+    "last_push": "2026-12-07T12:37:53Z",
     "days_since_push": 0,
     "default_branch": "main"
   },
   "ci": {
     "github_actions": [
       "mutation.yml",
+      "publish.yml",
       "tests.yml"
     ]
   },

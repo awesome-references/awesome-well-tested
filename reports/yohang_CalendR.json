@@ -1,6 +1,6 @@
 {
   "repository": "yohang/CalendR",
-  "verified_at": "2026-08-31T10:55:17.806444+00:00",
+  "verified_at": "2026-12-07T15:24:45.041257+00:00",
   "tier": "gold",
   "tier_reason": "Coverage 100.0% and mutation score 100.0%, backed by an independently hosted report",
   "coverage": {
@@ -8,8 +8,8 @@
     "coverage": 100.0,
     "branch": "main",
     "is_default_branch": true,
-    "measured_at": "2025-12-02T20:08:43Z",
-    "age_days": 271,
+    "measured_at": "2026-12-02T21:54:59Z",
+    "age_days": 4,
     "source": "https://coveralls.io/github/yohang/CalendR"
   },
   "mutation_score": 100.0,
@@ -29,6 +29,7 @@
     "source": "https://dashboard.stryker-mutator.io/reports/github.com/yohang/CalendR/main"
   },
   "mutation_ci_enforced": null,
+  "mutation_context": null,
   "parameterized_tests": {
     "frameworks": [
       {
@@ -50,12 +51,12 @@
     "description": "A modern, object-oriented calendar management library for PHP 8.2+.",
     "language": "PHP",
     "license": "MIT",
-    "stars": 467,
-    "forks": 67,
+    "stars": 466,
+    "forks": 66,
     "archived": false,
     "fork": false,
-    "last_push": "2025-12-02T20:13:31Z",
-    "days_since_push": 271,
+    "last_push": "2026-12-02T21:54:01Z",
+    "days_since_push": 4,
     "default_branch": "main"
   },
   "ci": {

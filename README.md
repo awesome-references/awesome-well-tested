@@ -42,15 +42,15 @@ projects publish none. It is not worth mistaking for a Gold one.
 
 | Repository                                                        | Tier                         | Coverage        | Mutation Score                           | Param. Tests   | Coverage Tool | Mutation Tool |
 | ----------------------------------------------------------------- | ---------------------------- | --------------- | ---------------------------------------- | -------------- | ------------- | ------------- |
-| [crypt-data](https://github.com/astrapi69/crypt-data)             | ![Gold](badges/gold.svg)     | 100%            | >= 95%                                   | JUnit 5        | JaCoCo        | PIT           |
+| [crypt-data](https://github.com/astrapi69/crypt-data)             | ![Silver](badges/silver.svg) | 100%            | 100% (self-reported)                     | JUnit 5        | JaCoCo        | PIT           |
 | [crypt-api](https://github.com/astrapi69/crypt-api)               | ![Gold](badges/gold.svg)     | 99.39% (master) | >= 95%                                   | JUnit 5        | JaCoCo        | PIT           |
-| [mystic-crypt](https://github.com/astrapi69/mystic-crypt)         | ![Gold](badges/gold.svg)     | 99.85%          | >= 99%                                   | JUnit 5        | JaCoCo        | PIT           |
+| [mystic-crypt](https://github.com/astrapi69/mystic-crypt)         | ![Gold](badges/gold.svg)     | 99.86%          | >= 99%                                   | JUnit 5        | JaCoCo        | PIT           |
 | [gen-tree](https://github.com/astrapi69/gen-tree)                 | ![Gold](badges/gold.svg)     | 98.41%          | >= 95% (97.1% strict, STRONGER)          | no             | JaCoCo        | PIT           |
 | [silly-collection](https://github.com/astrapi69/silly-collection) | ![Gold](badges/gold.svg)     | 99.87%          | >= 95% (97.4% strict, DEFAULTS,STRONGER) | no             | JaCoCo        | PIT           |
 | [checksum-up](https://github.com/astrapi69/checksum-up)           | ![Bronze](badges/bronze.svg) | 96.42% (master) | n/a                                      | n/a            | JaCoCo        | n/a           |
 | [randomizer](https://github.com/astrapi69/randomizer)             | ![Gold](badges/gold.svg)     | 95.74%          | >= 70% (94.2% strict, DEFAULTS)          | JUnit 5, jqwik | JaCoCo        | PIT           |
 | [iextrading4j](https://github.com/WojciechZankowski/iextrading4j) | ![Silver](badges/silver.svg) | 96.25% (2024)   | n/a                                      | no             | JaCoCo        | PIT           |
-| [checkstyle](https://github.com/checkstyle/checkstyle)            | ![Silver](badges/silver.svg) | 99.42% (2024)   | n/a                                      | JUnit 5        | JaCoCo        | PIT           |
+| [checkstyle](https://github.com/checkstyle/checkstyle)            | ![Gold](badges/gold.svg)     | 99.42% (2024)   | >= 99%                                   | JUnit 5        | JaCoCo        | PIT           |
 | [cactoos](https://github.com/yegor256/cactoos)                    | ![Silver](badges/silver.svg) | 90.07%          | n/a                                      | JUnit 5        | JaCoCo        | PIT           |
 
 ## Python
@@ -58,11 +58,11 @@ projects publish none. It is not worth mistaking for a Gold one.
 | Repository                                                                       | Tier                         | Coverage              | Mutation Score        | Param. Tests       | Coverage Tool | Mutation Tool |
 | -------------------------------------------------------------------------------- | ---------------------------- | --------------------- | --------------------- | ------------------ | ------------- | ------------- |
 | [btclib](https://github.com/btclib-org/btclib)                                   | ![Bronze](badges/bronze.svg) | 99.93% (dev)          | n/a                   | pytest, Hypothesis | pytest-cov    | n/a           |
-| [vera](https://github.com/aallan/vera)                                           | ![Silver](badges/silver.svg) | 95.84%                | n/a                   | pytest, Hypothesis | pytest-cov    | mutmut        |
+| [vera](https://github.com/aallan/vera)                                           | ![Silver](badges/silver.svg) | 95.91%                | n/a                   | pytest, Hypothesis | pytest-cov    | mutmut        |
 | [mutmut](https://github.com/boxed/mutmut)                                        | ![Silver](badges/silver.svg) | 81.44% (master, 2024) | n/a                   | no                 | Codecov       | mutmut        |
 | [iommi](https://github.com/iommirocks/iommi)                                     | ![Silver](badges/silver.svg) | 97.99%                | n/a                   | pytest             | pytest-cov    | mutmut        |
 | [awesome-well-tested](https://github.com/awesome-references/awesome-well-tested) | ![Silver](badges/silver.svg) | 95.09%                | n/a                   | no                 | coverage.py   | mutmut        |
-| [manuscripta](https://github.com/astrapi69/manuscripta)                          | ![Gold](badges/gold.svg)     | 95.77%                | >= 85% (96.8% strict) | pytest, Hypothesis | pytest-cov    | mutmut        |
+| [manuscripta](https://github.com/astrapi69/manuscripta)                          | ![Gold](badges/gold.svg)     | 96.05%                | >= 85% (96.6% strict) | pytest, Hypothesis | pytest-cov    | mutmut        |
 
 ## JavaScript / TypeScript
 
@@ -100,17 +100,17 @@ projects publish none. It is not worth mistaking for a Gold one.
 
 ## PHP
 
-| Repository                                                                           | Tier                         | Coverage                         | Mutation Score | Param. Tests | Coverage Tool | Mutation Tool |
-| ------------------------------------------------------------------------------------ | ---------------------------- | -------------------------------- | -------------- | ------------ | ------------- | ------------- |
-| [Porter](https://github.com/ScriptFUSION/Porter)                                     | ![Gold](badges/gold.svg)     | 100%                             | 97.91%         | PHPUnit      | PHPUnit       | Infection     |
-| [doctrine-mysql-come-back](https://github.com/facile-it/doctrine-mysql-come-back)    | ![Gold](badges/gold.svg)     | 100% (master)                    | >= 90%         | PHPUnit      | PHPUnit       | Infection     |
-| [Locale](https://github.com/giggsey/Locale)                                          | ![Gold](badges/gold.svg)     | 100% (1.9, 2020)                 | >= 92%         | PHPUnit      | PHPUnit       | Infection     |
-| [Tree](https://github.com/nicmart/Tree)                                              | ![Gold](badges/gold.svg)     | 100% (2025)                      | >= 100%        | no           | PHPUnit       | Infection     |
-| [CalendR](https://github.com/yohang/CalendR)                                         | ![Gold](badges/gold.svg)     | 100%                             | 100%           | PHPUnit      | Coveralls     | Infection     |
-| [easydb](https://github.com/paragonie/easydb)                                        | ![Silver](badges/silver.svg) | 97.42% (v1.3.0, 2019)            | n/a            | PHPUnit      | PHPUnit       | Infection     |
-| [php-standard-library](https://github.com/php-standard-library/php-standard-library) | ![Gold](badges/gold.svg)     | 96.57% (ci/ubuntu-tzdata-legacy) | 95.74%         | PHPUnit      | PHPUnit       | Infection     |
-| [iCal](https://github.com/markuspoerschke/iCal)                                      | ![Silver](badges/silver.svg) | 93.22% (2023)                    | n/a            | PHPUnit      | PHPUnit       | Infection     |
-| [stream-builder](https://github.com/Automattic/stream-builder)                       | ![Silver](badges/silver.svg) | 80.27%                           | n/a            | PHPUnit      | PHPUnit       | Infection     |
+| Repository                                                                           | Tier                         | Coverage                          | Mutation Score | Param. Tests | Coverage Tool | Mutation Tool |
+| ------------------------------------------------------------------------------------ | ---------------------------- | --------------------------------- | -------------- | ------------ | ------------- | ------------- |
+| [Porter](https://github.com/ScriptFUSION/Porter)                                     | ![Gold](badges/gold.svg)     | 100%                              | 97.91%         | PHPUnit      | PHPUnit       | Infection     |
+| [doctrine-mysql-come-back](https://github.com/facile-it/doctrine-mysql-come-back)    | ![Gold](badges/gold.svg)     | 100% (master)                     | >= 90%         | PHPUnit      | PHPUnit       | Infection     |
+| [Locale](https://github.com/giggsey/Locale)                                          | ![Gold](badges/gold.svg)     | 100% (1.9, 2020)                  | >= 92%         | PHPUnit      | PHPUnit       | Infection     |
+| [Tree](https://github.com/nicmart/Tree)                                              | ![Gold](badges/gold.svg)     | 100% (2025)                       | >= 100%        | no           | PHPUnit       | Infection     |
+| [CalendR](https://github.com/yohang/CalendR)                                         | ![Gold](badges/gold.svg)     | 100%                              | 100%           | PHPUnit      | Coveralls     | Infection     |
+| [easydb](https://github.com/paragonie/easydb)                                        | ![Silver](badges/silver.svg) | 97.42% (v1.3.0, 2019)             | n/a            | PHPUnit      | PHPUnit       | Infection     |
+| [php-standard-library](https://github.com/php-standard-library/php-standard-library) | ![Gold](badges/gold.svg)     | 96.55% (feat/type-discriminated…) | 95.74%         | PHPUnit      | PHPUnit       | Infection     |
+| [iCal](https://github.com/markuspoerschke/iCal)                                      | ![Silver](badges/silver.svg) | 93.22% (2023)                     | n/a            | PHPUnit      | PHPUnit       | Infection     |
+| [stream-builder](https://github.com/Automattic/stream-builder)                       | ![Silver](badges/silver.svg) | 80.28%                            | n/a            | PHPUnit      | PHPUnit       | Infection     |
 
 ## Other Languages
 
@@ -121,10 +121,10 @@ projects publish none. It is not worth mistaking for a Gold one.
 | [Auth0.swift](https://github.com/auth0/Auth0.swift)                   | Swift       | ![Bronze](badges/bronze.svg) | 91.26%             | n/a            | no                          | slather        | n/a           |
 | [benchee](https://github.com/bencheeorg/benchee)                      | Elixir      | ![Bronze](badges/bronze.svg) | 94.31%             | n/a            | no                          | excoveralls    | n/a           |
 | [NuRaft](https://github.com/eBay/NuRaft)                              | C++         | ![Bronze](badges/bronze.svg) | 88.11% (2025)      | n/a            | no                          | Codecov        | n/a           |
-| [mint](https://github.com/elixir-mint/mint)                           | Elixir      | ![Bronze](badges/bronze.svg) | 90.68%             | n/a            | StreamData property testing | excoveralls    | n/a           |
+| [mint](https://github.com/elixir-mint/mint)                           | Elixir      | ![Bronze](badges/bronze.svg) | 90.96%             | n/a            | StreamData property testing | excoveralls    | n/a           |
 | [rapidcheck](https://github.com/emil-e/rapidcheck)                    | C++         | ![Bronze](badges/bronze.svg) | 89.79% (dev, 2016) | n/a            | RapidCheck (property-based) | Coveralls      | n/a           |
 | [flutter_rust_bridge](https://github.com/fzyzcjy/flutter_rust_bridge) | Dart        | ![Bronze](badges/bronze.svg) | 99.25%             | n/a            | no                          | cargo-llvm-cov | n/a           |
-| [kotlin-jdsl](https://github.com/line/kotlin-jdsl)                    | Kotlin      | ![Bronze](badges/bronze.svg) | 91.38%             | n/a            | JUnit 5                     | Kover          | n/a           |
+| [kotlin-jdsl](https://github.com/line/kotlin-jdsl)                    | Kotlin      | ![Bronze](badges/bronze.svg) | 80.14%             | n/a            | JUnit 5                     | Kover          | n/a           |
 | [monix](https://github.com/monix/monix)                               | Scala       | ![Bronze](badges/bronze.svg) | 85% (master, 2024) | n/a            | ScalaCheck (property-based) | scoverage      | n/a           |
 | [riverpod](https://github.com/rrousselGit/riverpod)                   | Dart        | ![Bronze](badges/bronze.svg) | 89.48%             | n/a            | no                          | Codecov        | n/a           |
 | [skunk](https://github.com/typelevel/skunk)                           | Scala       | ![Bronze](badges/bronze.svg) | 85.16%             | n/a            | ScalaCheck (property-based) | scoverage      | n/a           |
