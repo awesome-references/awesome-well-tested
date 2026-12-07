@@ -1,15 +1,15 @@
 {
   "repository": "line/kotlin-jdsl",
-  "verified_at": "2026-11-30T15:29:59.283104+00:00",
+  "verified_at": "2026-12-07T15:25:44.906800+00:00",
   "tier": "bronze",
-  "tier_reason": "Coverage 91.38% with CI reporting, no mutation testing configured",
+  "tier_reason": "Coverage 80.14% with CI reporting, no mutation testing configured",
   "coverage": {
     "service": "Codecov",
-    "coverage": 91.38,
+    "coverage": 80.14,
     "branch": "main",
     "is_default_branch": true,
-    "measured_at": "2026-11-30T01:41:40.002570Z",
-    "age_days": 0,
+    "measured_at": "2026-12-02T10:41:13.253097Z",
+    "age_days": 5,
     "source": "https://codecov.io/gh/line/kotlin-jdsl"
   },
   "mutation_score": null,
@@ -40,8 +40,8 @@
     "forks": 104,
     "archived": false,
     "fork": false,
-    "last_push": "2026-11-29T23:44:07Z",
-    "days_since_push": 0,
+    "last_push": "2026-12-02T10:34:59Z",
+    "days_since_push": 5,
     "default_branch": "main"
   },
   "ci": {

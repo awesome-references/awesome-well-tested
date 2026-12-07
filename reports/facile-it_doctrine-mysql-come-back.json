@@ -1,6 +1,6 @@
 {
   "repository": "facile-it/doctrine-mysql-come-back",
-  "verified_at": "2026-11-30T15:28:34.273454+00:00",
+  "verified_at": "2026-12-07T15:24:30.293122+00:00",
   "tier": "gold",
   "tier_reason": "Coverage 100.0% and mutation score 90.0%, backed by a threshold the build enforces",
   "coverage": {
@@ -8,7 +8,7 @@
     "coverage": 100.0,
     "branch": "master",
     "is_default_branch": false,
-    "measured_at": "2026-11-30T03:46:39.968018Z",
+    "measured_at": "2026-12-07T03:46:37.000449Z",
     "age_days": 0,
     "source": "https://codecov.io/gh/facile-it/doctrine-mysql-come-back"
   },
@@ -21,23 +21,24 @@
     "threshold_from": "infection.json",
     "workflow": ".github/workflows/continuous-integration.yml",
     "run": {
-      "run_id": 45429532252,
-      "head_sha": "e0fc9c760913e8b2eab358f60d176213c84c12e7",
-      "created_at": "2026-11-24T15:47:15Z",
+      "run_id": 46859291185,
+      "head_sha": "47275c50907b7f0720ead8011c0162db23af12cb",
+      "created_at": "2026-12-02T10:15:26Z",
       "conclusion": "success",
       "event": "push",
       "passing": true,
       "jobs": {
         "Psalm": "success",
-        "Rector": "success",
         "Tests (PHP 8.4 / MySQL 8.0)": "success",
+        "Tests (PHP 8.2 / MySQL 8.0)": "success",
         "(PHP 8.5 / MySQL 8.4)": "success",
+        "Rector": "success",
+        "Code style": "success",
+        "(PHP 8.6 / MySQL 8.4)": "success",
         "Tests (PHP 8.1 / MySQL 8.0)": "success",
         "Lowest deps (PHP 8.1 / MySQL 5.7)": "success",
         "Infection (PHP 8.5 / MySQL 8.2)": "success",
-        "Code style": "success",
-        "Tests (PHP 8.3 / MySQL 8.0)": "success",
-        "Tests (PHP 8.2 / MySQL 8.0)": "success"
+        "Tests (PHP 8.3 / MySQL 8.0)": "success"
       }
     },
     "passing": true
@@ -62,12 +63,12 @@
     "description": "Doctrine DBAL able to try reconnect on MySQL has gone away exceptions",
     "language": "PHP",
     "license": "Apache-2.0",
-    "stars": 209,
+    "stars": 210,
     "forks": 47,
     "archived": false,
     "fork": false,
-    "last_push": "2026-11-28T22:13:29Z",
-    "days_since_push": 1,
+    "last_push": "2026-12-02T10:15:25Z",
+    "days_since_push": 5,
     "default_branch": "3.x"
   },
   "ci": {
