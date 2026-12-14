@@ -1,14 +1,14 @@
 {
   "repository": "elixir-mint/mint",
-  "verified_at": "2026-11-30T15:29:45.145788+00:00",
+  "verified_at": "2026-12-14T20:54:24.355120+00:00",
   "tier": "bronze",
-  "tier_reason": "Coverage 90.68% with CI reporting, no mutation testing configured",
+  "tier_reason": "Coverage 91.75% with CI reporting, no mutation testing configured",
   "coverage": {
     "service": "Coveralls",
-    "coverage": 90.68,
-    "branch": "main",
-    "is_default_branch": true,
-    "measured_at": "2026-11-30T14:27:33Z",
+    "coverage": 91.75,
+    "branch": "dependency-review-pull-request",
+    "is_default_branch": false,
+    "measured_at": "2026-12-14T19:29:37Z",
     "age_days": 0,
     "source": "https://coveralls.io/github/elixir-mint/mint"
   },
@@ -37,16 +37,19 @@
     "language": "Elixir",
     "license": "Apache-2.0",
     "stars": 1420,
-    "forks": 133,
+    "forks": 134,
     "archived": false,
     "fork": false,
-    "last_push": "2026-11-30T14:25:45Z",
+    "last_push": "2026-12-14T19:27:52Z",
     "days_since_push": 0,
     "default_branch": "main"
   },
   "ci": {
     "github_actions": [
-      "main.yml"
+      "codeql.yml",
+      "dependency-review.yml",
+      "main.yml",
+      "publish.yml"
     ]
   },
   "coverage_tools": {
